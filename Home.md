@@ -1,1 +1,18 @@
-Welcome to the zigi wiki!
+# What is zigi
+
+Zigi is an ISPF git client initially written by Henri Kuiper and Lionel B. Dyck based on the very first version of zigi that was nothing more than a simple 'ISPEXEC'.
+
+# Features
+
+Zigi's first release has the following features
+* Setting up git usage on z/OS for the first time
+* Creating local repositories of MVS-datasets ('flat-files' and 'PDSes' only, we don't support VSAMS lol)
+* Cloning remote (zigi managed) repositories
+* Branching and Commiting
+* Diffs
+
+Merging is not yet implemented. But seeing as zigi is open source it will be added one way or the other :)
+ 
+
+
+
