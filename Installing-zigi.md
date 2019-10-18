@@ -4,7 +4,7 @@
 Make sure that git is installed on your system :)
 
 ## Installation steps
-From USS execute the following commands
+From USS (use an SSH connection, not TSO OMVS please) execute the following commands
 
     git clone git@github.com:wizardofzos/zigi.git
     cd zigi
