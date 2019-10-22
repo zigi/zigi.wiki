@@ -1,6 +1,6 @@
 # Contributing to zigi
 
-So you want to contribute to zigi-development? What better way to do so than from within zigi? (sometimes referred to as 'zigiception').
+So you want to contribute to zigi-development? What better way to do so than from within zigi? (sometimes referred to as '**zigiception**').
 
 In order to contribute to zigi perform the following steps (after installation of zigi)
 
