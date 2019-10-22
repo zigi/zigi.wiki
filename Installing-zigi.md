@@ -12,5 +12,5 @@ From USS (use an SSH connection, not TSO OMVS please) execute the following comm
 
 Follow the installation dialog, select a PREFIX if you want to install zigi to a different location than the default (ZIGI.V1R0).
 
-The end of the installer will tell you the command to start zigi from TSO
+The end of the installer give you the TSO-command to start zigi from TSO/ISPF
 
