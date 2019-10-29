@@ -12,7 +12,7 @@ The file .zigi/dsn has at least the following info:
     # Contains all datasets managed in git via zigi
     # Don't edit unless you know what you're doing :)
 
-The following can be added:
+# v1.1 dsn file
 
     SYSDSNAME=JUST.A.PDS,SYSRECFM=VB,SYSDSORG=PO,SYSLRECL=255,SYSBLKSIZE=27998
     SYSDSNAME=ANOTHER.EXEC,SYSRECFM=FB,SYSDSORG=PO,SYSLRECL=80,SYSBLKSIZE=32720
