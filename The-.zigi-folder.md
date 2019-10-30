@@ -23,8 +23,11 @@ The file .zigi/dsn has at least the following info:
 
 #### Meaning of the 'words' in the file.
 
-First word, SYSDSNAME. The name of the dataset
-Second word, SYSDSORG. Currently supported: PS, PO (think folders and files)
-Third word, SYSRECFM. VB or FB
-Fourth Word, SYSLRECL. The logical record length of the dataset. 1-32760, usually 80 or 255
-Fifth Word, SYSBLKSIZE. The blocksize
+    JUST.A.PDS po vb 255 27998
+    |          |  |  |   |
+    |          |  |  |   SYSBLKSIZE
+    |          |  |  SYSLRECL
+    |          |  SYSRECFM
+    |          SYSDSORG
+    SYSDSNAME
+
