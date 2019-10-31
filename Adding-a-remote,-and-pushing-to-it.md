@@ -1,5 +1,5 @@
 # Remotes
-So, you've created your first repository, but now you want to push it to a remote repo (GitHub, BitBucket, GitLab, ...).
+So, you've created your first repository [wiki](https://github.com/wizardofzos/zigi/wiki/Create-a-repo-from-scratch) here, but now you want to push it to a remote repo (GitHub, BitBucket, GitLab, ...).
 
 ### Create new repository at GitHub
 After creating your repository (and probably adding some datasets to it) head on over to your 'external'-repository website (GitHub used in this example) and create a new repo.
