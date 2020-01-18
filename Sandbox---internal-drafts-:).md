@@ -40,7 +40,7 @@ Some development standards that I’ve tried to follow – perhaps we should put
 9.	Standard OMVS, ISPF and REXX services are used so that zigi can be installed at any site with the only pre-req of git
 10.	ISPF Panel menu bars are not used – the reason is that most of them use special characters that cause a problem in the ebcdic/ascii process resulting in the panels becoming corrupt
     a.	Could be fixed with some work
-`
+
 
 
      
