@@ -16,4 +16,10 @@ These are zigi managed git repositories.
 
 [ISPF PDS Sync Dialog](https://github.com/lbdyck/zsync)
 
+[PLPISPF - Product Launch Point dynamic ISPF Menu](https://github.com/lbdyck/plpispf)
+
+[FIXKEYS - Change ISPF Function Key(s) across all Profiles](https://github.com/lbdyck/fixkeys)
+
+
+
 Share your's and the list will grow.
