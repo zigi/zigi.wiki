@@ -6,7 +6,7 @@ These are **zigi** managed git repositories. **Please** share your repository in
 
 [ISPF Edit Spell Checker ](https://github.com/lbdyck/spellc) - an ISPF Edit macro that will do basic spell checking with a provided dictionary of over 19K words. (LBD)
 
-[Align](git@github.com:lbdyck/Align.git) - an ISPF Edit macro to align text (left, center, right,reverse). (LBD)
+[Align](https://github.com/lbdyck/Align) - an ISPF Edit macro to align text (left, center, right,reverse). (LBD)
 
 [ISPF Developer Tips and Tricks](https://github.com/lbdyck/ispftips) - a document with a lot of tips and tricks for developing user-friendly ISPF applications. Includes a PDS with working examples that can be copied and used immediately. (LBD)
 
