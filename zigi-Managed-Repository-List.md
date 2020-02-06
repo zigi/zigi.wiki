@@ -1,4 +1,4 @@
-These are **zigi** managed git repositories. **Please **share your repository information and help us grow this list.
+These are **zigi** managed git repositories. **Please** share your repository information and help us grow this list.
 
 [zigi](https://github.com/wizardofzos/zigi) - the z/OS ISPF Git Interface. Of course, it will be managed by zigi.
 
