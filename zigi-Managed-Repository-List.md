@@ -28,4 +28,4 @@ These are **zigi** managed git repositories. **Please** share your repository in
 
 [RUNC](https://github.com/lbdyck/runc) - Run commands for TSO, SDSF, ISPF, and more from ISPF Edit (or View) data. It can be used to script a process. Initially written for use in a DR situation where a guided process was required. (LBD)
 
-[REXXFORM - ISPF Edit Macro to Nicely Format REXX Code](https://github.com/lbdyck/rexxform) - nicely format REXX code under ISPF Edit. Ported from XEDIT and enhanced with ISPF Edit features.
+[REXXFORM - ISPF Edit Macro to Nicely Format REXX Code](https://github.com/lbdyck/rexxform) - nicely format REXX code under ISPF Edit. Ported from XEDIT and enhanced with ISPF Edit features. (LBD)
