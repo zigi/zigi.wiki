@@ -24,6 +24,8 @@ These are **zigi** managed git repositories. **Please** share your repository in
 
 [RACFADM](https://github.com/lbdyck/racfadm) - Simplified RACF Administration ISPF Dialog.
 
+[RACF Reports-On-Demand](https://github.com/lbdyck/racfrod) - This is a great application that makes it easy to generate many different RACF reports. The application does use the IBM DFSort ICETool to format the reports derived from the RACF IRRDBU00 unload utility.
+
 [RUNC](https://github.com/lbdyck/runc) - Run commands for TSO, SDSF, ISPF, and more from ISPF Edit (or View) data. It can be used to script a process. Initially written for use in a DR situation where a guided process was required. (LBD)
 
 
