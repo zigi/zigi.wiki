@@ -30,4 +30,6 @@ These are **zigi** managed git repositories. **Please** share your repository in
 
 [REXXFORM - ISPF Edit Macro to Nicely Format REXX Code](https://github.com/lbdyck/rexxform) - nicely format REXX code under ISPF Edit. Ported from XEDIT and enhanced with ISPF Edit features. (LBD)
 
-[SetClip - ISPF Clipboard Manager](https://github.com/lbdyck/setclip) - define clipboards to be updated when ISPF starts and manage them. (LBD)
+[SetClip - ISPF Clipboard Manager](https://github.com/lbdyck/setclip) - define clipboards to be updated when ISPF starts and manages them. (LBD)
+
+[zStart - ISPF Application to Manage the ZSTART ISPF auto-startup variable](https://github.com/lbdyck/zstart) - Easily review and update the ZSTART ISPF Profile variable that controls what auto-starts when ISPF starts.  (LBD)
