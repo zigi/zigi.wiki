@@ -1,35 +1,37 @@
 These are **zigi** managed git repositories. **Please** share your repository information and help us grow this list.
 
-[zigi](https://github.com/wizardofzos/zigi) - the z/OS ISPF Git Interface. Of course, it will be managed by zigi.
+Obviously the first is [zigi](https://github.com/wizardofzos/zigi) - the z/OS ISPF Git Interface. Of course, it will be managed by zigi. Without this the other repositories can be a challenge to clone and install.
 
-[GitHelp](https://github.com/lbdyck/githelp) is a simple to use ISPF interface to the git man pages. It is included as part of zigi but separated out for those who may not be using zigi. (LBD)
-
-[ISPF Edit Spell Checker ](https://github.com/lbdyck/spellc) - an ISPF Edit macro that will do basic spell checking with a provided dictionary of over 19K words. (LBD)
+====================================================================================
 
 [Align](https://github.com/lbdyck/Align) - an ISPF Edit macro to align text (left, center, right,reverse). (LBD)
+
+[FIXKEYS - Change ISPF Function Key(s) across all Profiles](https://github.com/lbdyck/fixkeys) - change one, or more, function keys across all ISPF Profiles in the active profile dataset. This was initially written to set F12 to RETRIEVE (or for SDSF CRETRIEVE). (LBD)
+
+[GitHelp](https://github.com/lbdyck/githelp) is a simple to use ISPF interface to the git man pages. It is included as part of zigi but separated out for those who may not be using zigi. (LBD)
 
 [ISPF Developer Tips and Tricks](https://github.com/lbdyck/ispftips) - a document with a lot of tips and tricks for developing user-friendly ISPF applications. Includes a PDS with working examples that can be copied and used immediately. (LBD)
 
 [PDSEGEN](https://github.com/lbdyck/pdsegen) - THE application for ISPF for working with PDSE Version 2 libraries with member generations. This is what IBM should have released when they made member generations available. Includes the capability of copying, backup, and restoration of a PDSE with member generations. (LBD)
 
-[ISPF Edit Label Save/Restore](https://github.com/lbdyck/savelab) - Saving and Restoring ISPF Edit Labels across edit sessions. Finally making the use of Edit Labels worthwhile. Try it - you'll love it. (LBD)
-
-[Trap TSO Command Messages (TSOTRAP)](https://github.com/lbdyck/tsotrap) - Issue a TSO command and browse or view the results. (LBD)
-
-[ISPF PDS Sync Dialog](https://github.com/lbdyck/zsync) - compare and synchronize two partitioned datasets using ISPF statistics or raw data. (LBD)
-
 [PLPISPF - Product Launch Point dynamic ISPF Menu](https://github.com/lbdyck/plpispf) - eliminate the need to update IBM/ISV provided menus or the need to create local ISPF menus by using this application to dynamically create a searchable, scrollable, ISPF menu. Supports nested menus, group menus, and personalized menus. Define for each application all the libraries (ISPF, Steplib, REXX/CLIST) and how the application is invoked (command, panel, pgm). (LBD)
 
-[FIXKEYS - Change ISPF Function Key(s) across all Profiles](https://github.com/lbdyck/fixkeys) - change one, or more, function keys across all ISPF Profiles in the active profile dataset. This was initially written to set F12 to RETRIEVE (or for SDSF CRETRIEVE). (LBD)
+[REXXFORM - ISPF Edit Macro to Nicely Format REXX Code](https://github.com/lbdyck/rexxform) - nicely format REXX code under ISPF Edit. Ported from XEDIT and enhanced with ISPF Edit features. (LBD)
+
+[RUNC](https://github.com/lbdyck/runc) - Run commands for TSO, SDSF, ISPF, and more from ISPF Edit (or View) data. It can be used to script a process. Initially written for use in a DR situation where a guided process was required. (LBD)
+
+[SetClip - ISPF Clipboard Manager](https://github.com/lbdyck/setclip) - define clipboards to be updated when ISPF starts and manages them. (LBD)
+
+[SAVELAB - ISPF Edit Label Save/Restore](https://github.com/lbdyck/savelab) - Saving and Restoring ISPF Edit Labels across edit sessions. Finally making the use of Edit Labels worthwhile. Try it - you'll love it. (LBD)
 
 [RACFADM](https://github.com/lbdyck/racfadm) - Simplified RACF Administration ISPF Dialog.
 
 [RACF Reports-On-Demand](https://github.com/lbdyck/racfrod) - This is a great application that makes it easy to generate many different RACF reports. The application does use the IBM DFSort ICETool to format the reports derived from the RACF IRRDBU00 unload utility.
 
-[RUNC](https://github.com/lbdyck/runc) - Run commands for TSO, SDSF, ISPF, and more from ISPF Edit (or View) data. It can be used to script a process. Initially written for use in a DR situation where a guided process was required. (LBD)
+[SPELLC - ISPF Edit Spell Checker ](https://github.com/lbdyck/spellc) - an ISPF Edit macro that will do basic spell checking with a provided dictionary of over 19K words. (LBD)
 
-[REXXFORM - ISPF Edit Macro to Nicely Format REXX Code](https://github.com/lbdyck/rexxform) - nicely format REXX code under ISPF Edit. Ported from XEDIT and enhanced with ISPF Edit features. (LBD)
-
-[SetClip - ISPF Clipboard Manager](https://github.com/lbdyck/setclip) - define clipboards to be updated when ISPF starts and manages them. (LBD)
+[Trap TSO Command Messages (TSOTRAP)](https://github.com/lbdyck/tsotrap) - Issue a TSO command and browse or view the results. (LBD)
 
 [zStart - ISPF Application to Manage the ZSTART ISPF auto-startup variable](https://github.com/lbdyck/zstart) - Easily review and update the ZSTART ISPF Profile variable that controls what auto-starts when ISPF starts.  (LBD)
+
+[ZSYNC - ISPF PDS Sync Dialog](https://github.com/lbdyck/zsync) - compare and synchronize two partitioned datasets using ISPF statistics or raw data. (LBD)
