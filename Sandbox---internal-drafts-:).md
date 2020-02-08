@@ -9,10 +9,10 @@ Some ideas – not sure where/how you’d like to track these
        a change is minimal at best.
     d. Provide a Check command (or some other name) to re-drive update_repo_metadata on demand.
 2. Get to the ISPF tutorial for Getting Started and Common Scenarios - both are tbd for now
-3. Support for mixed binary/text members in a single PDS
+3. Support for mixed binary/text members in a single PDS **Done**
 4. Figure a way with merge to identify the updated elements so that we can do a selective update of the z/OS
    datasets as we do for pull
-5. Get the Undo working (for files, PS datasets, and PDS members). Should work on  both Modified and Ready to commit.
+5. Get the Undo working (for files, PS datasets, and PDS members). Should work on both Modified and Ready to commit.
 6. Delete obsolete code and comments.
 7. Probably many other things I can't think of right now.
 
