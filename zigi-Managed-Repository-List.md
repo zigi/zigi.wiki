@@ -2,7 +2,7 @@ These are **zigi** managed git repositories. **Please** share your repository in
 
 Obviously the first is [zigi](https://github.com/wizardofzos/zigi) - the z/OS ISPF Git Interface. Of course, it will be managed by zigi. Without this the other repositories can be a challenge to clone and install.
 
-====================================================================================
+========================================
 
 [Align](https://github.com/lbdyck/Align) - an ISPF Edit macro to align text (left, center, right,reverse). (LBD)
 
