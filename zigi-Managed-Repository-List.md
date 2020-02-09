@@ -32,6 +32,10 @@ Obviously the first is [zigi](https://github.com/wizardofzos/zigi) - the z/OS IS
 
 [Trap TSO Command Messages (TSOTRAP)](https://github.com/lbdyck/tsotrap) - Issue a TSO command and browse or view the results. (LBD)
 
+[TRYIT - ISPF Edit command to test the member being edited](https://github.com/lbdyck/tryit) - great for REXX and ISPF Panels, and more. (LBD)
+
+[ZFSTools - a collection of ISPF dialogs to help with ZFS Admin](https://github.com/lbdyck/zfstools) - useful tools to manage ZFS filesystems. (LBD)
+
 [zStart - ISPF Application to Manage the ZSTART ISPF auto-startup variable](https://github.com/lbdyck/zstart) - Easily review and update the ZSTART ISPF Profile variable that controls what auto-starts when ISPF starts.  (LBD)
 
 [ZSYNC - ISPF PDS Sync Dialog](https://github.com/lbdyck/zsync) - compare and synchronize two partitioned datasets using ISPF statistics or raw data. (LBD)
