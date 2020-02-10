@@ -12,6 +12,8 @@ Obviously the first is [zigi](https://github.com/wizardofzos/zigi) - the z/OS IS
 
 [ISPF Developer Tips and Tricks](https://github.com/lbdyck/ispftips) - a document with a lot of tips and tricks for developing user-friendly ISPF applications. Includes a PDS with working examples that can be copied and used immediately. (LBD)
 
+[OMVSMAN - ISPF dialog access to OMVS Manpages](https://github.com/lbdyck/omvsman) - make access to OMVS manpages easy. (LBD)
+
 [PDSEGEN](https://github.com/lbdyck/pdsegen) - THE application for ISPF for working with PDSE Version 2 libraries with member generations. This is what IBM should have released when they made member generations available. Includes the capability of copying, backup, and restoration of a PDSE with member generations. (LBD)
 
 [PLPISPF - Product Launch Point dynamic ISPF Menu](https://github.com/lbdyck/plpispf) - eliminate the need to update IBM/ISV provided menus or the need to create local ISPF menus by using this application to dynamically create a searchable, scrollable, ISPF menu. Supports nested menus, group menus, and personalized menus. Define for each application all the libraries (ISPF, Steplib, REXX/CLIST) and how the application is invoked (command, panel, pgm). (LBD)
@@ -39,3 +41,5 @@ Obviously the first is [zigi](https://github.com/wizardofzos/zigi) - the z/OS IS
 [zStart - ISPF Application to Manage the ZSTART ISPF auto-startup variable](https://github.com/lbdyck/zstart) - Easily review and update the ZSTART ISPF Profile variable that controls what auto-starts when ISPF starts.  (LBD)
 
 [ZSYNC - ISPF PDS Sync Dialog](https://github.com/lbdyck/zsync) - compare and synchronize two partitioned datasets using ISPF statistics or raw data. (LBD)
+
+[zTSOHelp - ISPF dialog to simplify access to TSO Help info](https://github.com/lbdyck/ztsohelp) - Make access to TSO Help information easy and painless using this ISPF application.  (LBD)
