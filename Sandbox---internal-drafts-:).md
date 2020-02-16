@@ -18,10 +18,6 @@ Some ideas – not sure where/how you’d like to track these
 8. What else ???
 
 Note for 2.1 – can you please review all the ISPF tutorial panels for content, etc. and I suspect there may be more names for the ZIGIHAU (author/contributor) tutorial panel.
-
-
-Note 2: I looked at the UNDO routine and it will need to be updated to use usssafe instead of the translation for special chars for the member name. Also need to be updated to do a selective refresh.
-
  
 Some development standards that I’ve tried to follow – perhaps we should put these on a wiki and elaborate on them:
 
