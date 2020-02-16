@@ -14,19 +14,15 @@ Some ideas – not sure where/how you’d like to track these
    datasets as we do for pull
 5. Get the Undo working (for files, PS datasets, and PDS members). Should work on both Modified and Ready to commit.
 6. Delete obsolete code and comments.
-7. Probably many other things I can't think of right now.
+7. Support for STASH?
+8. What else ???
 
+Note for 2.1 – can you please review all the ISPF tutorial panels for content, etc. and I suspect there may be more names for the ZIGIHAU (author/contributor) tutorial panel.
 
- 
-
-Note for 2.0 – can you please review all the ISPF tutorial panels for content, etc. and I suspect there may be more names for the ZIGIHAU (author/contributor) tutorial panel.
-
- 
 
 Note 2: I looked at the UNDO routine and it will need to be updated to use usssafe instead of the translation for special chars for the member name. Also need to be updated to do a selective refresh.
 
  
-
 Some development standards that I’ve tried to follow – perhaps we should put these on a wiki and elaborate on them:
 
 1.	When doing something multiple times in rexx create a subroutine for consistency that is accessed as a function if possible
