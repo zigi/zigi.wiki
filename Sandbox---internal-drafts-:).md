@@ -8,8 +8,7 @@ Some ideas – not sure where/how you’d like to track these
 
     b) After that no need to redo unless the user edits a file and in that case the tag can be done programmatically.
 
-    c) Since the idea of Git is that each user has their own local repository the likelihood of anyone else making
-       a change is minimal at best.
+    c) Since the idea of Git is that each user has their own local repository the likelihood of anyone else making a change is minimal at best.
 
     d) Provide a Check command (or some other name) to re-drive update_repo_metadata on demand.
 
