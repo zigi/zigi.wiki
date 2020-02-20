@@ -15,7 +15,7 @@ Some ideas – not sure where/how you’d like to track these
 2. Get to the ISPF tutorial for Getting Started and Common Scenarios - both are tbd for now
 3. Support for mixed binary/text members in a single PDS **Done**
 4. Figure a way with merge to identify the updated elements so that we can do a selective update of the z/OS
-   datasets as we do for pull
+   datasets as we do for pull. **This may be impossible as all the queries/etc have the deletes but not the renames or adds **
 5. Get the Undo working (for files, PS datasets, and PDS members). Should work on both Modified and Ready to commit.
 6. Delete obsolete code and comments.
 7. Support for STASH?
