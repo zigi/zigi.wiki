@@ -6,6 +6,8 @@ Obviously the first is [zigi](https://github.com/wizardofzos/zigi) - the z/OS IS
 
 [Align](https://github.com/lbdyck/Align) - an ISPF Edit macro to align text (left, center, right,reverse). (LBD)
 
+[BODY - ISPF Edit macro to report ISPF Panel Body size](https://github.com/lbdyck/body) - very handy to determine if the panel is too deep for the intended ISPF user audience and to determine window size and recommended AddPop parameters if the panel is a PopUp panel.
+
 [FIXKEYS - Change ISPF Function Key(s) across all Profiles](https://github.com/lbdyck/fixkeys) - change one, or more, function keys across all ISPF Profiles in the active profile dataset. This was initially written to set F12 to RETRIEVE (or for SDSF CRETRIEVE). (LBD)
 
 [GitHelp](https://github.com/lbdyck/githelp) is a simple to use ISPF interface to the git man pages. It is included as part of zigi but separated out for those who may not be using zigi. (LBD)
