@@ -34,6 +34,8 @@ Obviously the first is [zigi](https://github.com/wizardofzos/zigi) - the z/OS IS
 
 [SPELLC - ISPF Edit Spell Checker ](https://github.com/lbdyck/spellc) - an ISPF Edit macro that will do basic spell checking with a provided dictionary of over 19K words. (LBD)
 
+[TUTORPRT - ISPF Tutorial Print Tool](https://github.com/lbdyck/tutorprint) - Print ISPF tutorials starting from a provided tutorial panel. Optional formats are text, HTML, PDF, or RTF (requires the TXT2HTML/TXT2PDF/TXT2RTF tools from www.lbdsoftware.com).  (LBD)
+
 [Trap TSO Command Messages (TSOTRAP)](https://github.com/lbdyck/tsotrap) - Issue a TSO command and browse or view the results. (LBD)
 
 [TRYIT - ISPF Edit command to test the member being edited](https://github.com/lbdyck/tryit) - great for REXX and ISPF Panels, and more. (LBD)
