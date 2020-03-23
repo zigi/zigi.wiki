@@ -12,6 +12,8 @@ Obviously the first is [zigi](https://github.com/wizardofzos/zigi) - the z/OS IS
 
 [GitHelp](https://github.com/lbdyck/githelp) is a simple to use ISPF interface to the git man pages. It is included as part of zigi but separated out for those who may not be using zigi. (LBD)
 
+[IEBPDSE Front-End ISPF Dialog](https://github.com/lbdyck/iebpdse) - simple to use interface to the IBM IEBPDSE utility. (LBD)
+
 [ISPF Developer Tips and Tricks](https://github.com/lbdyck/ispftips) - a document with a lot of tips and tricks for developing user-friendly ISPF applications. Includes a PDS with working examples that can be copied and used immediately. (LBD)
 
 [OMVSMAN - ISPF dialog access to OMVS Manpages](https://github.com/lbdyck/omvsman) - make access to OMVS manpages easy. (LBD)
