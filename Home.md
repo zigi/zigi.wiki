@@ -4,7 +4,7 @@ Zigi is an ISPF git client initially written by Henri Kuiper and Lionel B. Dyck 
 
 # Features
 
-Zigi's first release has the following features
+Zigi's first release had the following features
 * Setting up git usage on z/OS for the first time
 * Creating local repositories of MVS-datasets (PO and PS only, we don't support VSAMS lol)
 * Multi-DCB Support (FB,VB and "any" LRCEL)
@@ -13,7 +13,7 @@ Zigi's first release has the following features
 * Pulling and Pushing
 * Diffs and Greps
 
-Merging is not yet implemented. But seeing as zigi is open source it will be added one way or the other :)
+Check out the latest release [here](https://github.com/wizardofzos/zigi/releases/latest)
 
 
 Henri Kuiper & Lionel B. Dyck
