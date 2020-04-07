@@ -18,7 +18,7 @@ Some ideas – not sure where/how you’d like to track these
    datasets as we do for pull. **This may be impossible as all the queries/etc have the deletes but not the renames or adds **
 5. Get the Undo working (for files, PS datasets, and PDS members). Should work on both Modified and Ready to commit.
 6. Delete obsolete code and comments.
-7. Support for STASH?
+7. Support for STASH? **done**
 8. What else ???
 
 Note for 2.1 – can you please review all the ISPF tutorial panels for content, etc. and I suspect there may be more names for the ZIGIHAU (author/contributor) tutorial panel.
