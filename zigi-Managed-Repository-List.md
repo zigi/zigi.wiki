@@ -16,6 +16,8 @@ Obviously the first is [zigi](https://github.com/wizardofzos/zigi) - the z/OS IS
 
 [ISPF Developer Tips and Tricks](https://github.com/lbdyck/ispftips) - a document with a lot of tips and tricks for developing user-friendly ISPF applications. Includes a PDS with working examples that can be copied and used immediately. (LBD)
 
+[OMVSCOPY - Copy between OMVS and z/OS and z/OS to OMVS](https://github.com/lbdyck/omvscopy) - a simple to use ISPF dialog. (LBD)
+
 [OMVSMAN - ISPF dialog access to OMVS Manpages](https://github.com/lbdyck/omvsman) - make access to OMVS manpages easy. (LBD)
 
 [PDSEGEN](https://github.com/lbdyck/pdsegen) - THE application for ISPF for working with PDSE Version 2 libraries with member generations. This is what IBM should have released when they made member generations available. Includes the capability of copying, backup, and restoration of a PDSE with member generations. (LBD)
