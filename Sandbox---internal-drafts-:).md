@@ -2,20 +2,20 @@ Some ideas – not sure where/how you’d like to track these
 
  
 1. Reduce the number of times that update_repo_metadata has to be called as it takes a long time, especially 
-   for large repositories.
+   for large repositories. *Done*
 
-    a) On entry that is fine as zigi needs to check for updates.
+    a) On entry that is fine as zigi needs to check for updates. 
 
     b) After that no need to redo unless the user edits a file and in that case the tag can be done programmatically.
 
     c) Since the idea of Git is that each user has their own local repository the likelihood of anyone else making a change is minimal at best.
 
-    d) Provide a Check command (or some other name) to re-drive update_repo_metadata on demand.
+    d) Provide a Check command (or some other name) to re-drive update_repo_metadata on demand. 
 
 2. Get to the ISPF tutorial for Getting Started and Common Scenarios - both are tbd for now
 3. Support for mixed binary/text members in a single PDS **Done**
 4. Figure a way with merge to identify the updated elements so that we can do a selective update of the z/OS
-   datasets as we do for pull. **This may be impossible as all the queries/etc have the deletes but not the renames or adds **
+   datasets as we do for pull. *Done*
 5. Get the Undo working (for files, PS datasets, and PDS members). Should work on both Modified and Ready to commit.
 6. Delete obsolete code and comments.
 7. Support for STASH? **done**
