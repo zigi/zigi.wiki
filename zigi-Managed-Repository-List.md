@@ -10,6 +10,8 @@ Obviously the first is [zigi](https://github.com/wizardofzos/zigi) - the z/OS IS
 
 [CMT - ISPF Edit Command to Simplify Entry of Comments](https://github.com/lbdyck/cmt) - provides a simple, structured, process to enter comments into source code, JCL, etc. (LBD)
 
+[EDITMAC](https://github.com/lbdyck/editmac) - Execute inline ISPF Edit Macros. No need to create an edit macro in your clist/exec library for one off requirements. (LBD)
+
 [FIXKEYS - Change ISPF Function Key(s) across all Profiles](https://github.com/lbdyck/fixkeys) - change one, or more, function keys across all ISPF Profiles in the active profile dataset. This was initially written to set F12 to RETRIEVE (or for SDSF CRETRIEVE). (LBD)
 
 [GitHelp](https://github.com/lbdyck/githelp) is a simple to use ISPF interface to the git man pages. It is included as part of zigi but separated out for those who may not be using zigi. (LBD)
@@ -30,7 +32,7 @@ Obviously the first is [zigi](https://github.com/wizardofzos/zigi) - the z/OS IS
 
 [REXXFORM - ISPF Edit Macro to Nicely Format REXX Code](https://github.com/lbdyck/rexxform) - nicely format REXX code under ISPF Edit. Ported from XEDIT and enhanced with ISPF Edit features. (LBD)
 
-[RUNC](https://github.com/lbdyck/runc) - Run commands for TSO, SDSF, ISPF, and more from ISPF Edit (or View) data. It can be used to script a process. Initially written for use in a DR situation where a guided process was required. (LBD)
+[RUNC](https://github.com/lbdyck/runc) - Run commands for TSO, SDSF, ISPF, and more from ISPF Edit (or View) data. It can be used to script a process. Initially written for use in a DR situation where a guided process was required. Now with support for inline ISPF Edit Macros.(LBD)
 
 [SAVELAB - ISPF Edit Label Save/Restore](https://github.com/lbdyck/savelab) - Saving and Restoring ISPF Edit Labels across edit sessions. Finally making the use of Edit Labels worthwhile. Try it - you'll love it. (LBD)
 
