@@ -6,7 +6,7 @@ Obviously the first is [zigi](https://github.com/wizardofzos/zigi) - the z/OS IS
 
 [Align](https://github.com/lbdyck/Align) - an ISPF Edit macro to align text (left, center, right,reverse). (LBD)
 
-[ALLOCADD](https://github.com/lbdyck/allocadd) - a REXX Concatenation Command package that includes ALLOCADD to allocate a DD or add a dataset(s) to an existing allocation. Also includes DEALLOC to remove a dataset from an existing DD allocation. (LBD)
+[CONCATIT](https://github.com/lbdyck/concatit) - a REXX Concatenation Command package that includes ALLOCADD to allocate a DD or add a dataset(s) to an existing allocation. Also includes DEALLOC to remove a dataset from an existing DD allocation. And for those who only want one exec try CONCATIT which does ADD, Remove, and List. (LBD)
 
 [BODY - ISPF Edit macro to report ISPF Panel Body size](https://github.com/lbdyck/body) - very handy to determine if the panel is too deep for the intended ISPF user audience and to determine window size and recommended AddPop parameters if the panel is a PopUp panel. (LBD)
 
