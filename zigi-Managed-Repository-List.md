@@ -6,6 +6,8 @@ Obviously the first is [zigi](https://github.com/wizardofzos/zigi) - the z/OS IS
 
 [Align](https://github.com/lbdyck/Align) - an ISPF Edit macro to align text (left, center, right,reverse). (LBD)
 
+[ALLOCADD](https://github.com/lbdyck/allocadd) - a REXX Concatenation Command (LBD)
+
 [BODY - ISPF Edit macro to report ISPF Panel Body size](https://github.com/lbdyck/body) - very handy to determine if the panel is too deep for the intended ISPF user audience and to determine window size and recommended AddPop parameters if the panel is a PopUp panel. (LBD)
 
 [CMT - ISPF Edit Command to Simplify Entry of Comments](https://github.com/lbdyck/cmt) - provides a simple, structured, process to enter comments into source code, JCL, etc. (LBD)
